@@ -1,37 +1,39 @@
 ---
 slug: "vi/fonts"
-title: "Q: how can I type sitelen pona?"
-description: "Learn about fonts!"
+title: "H: làm sao để gõ sitelen pona?"
+description: "Học về phông chữ!"
 ---
 
-*sitelen pona* is really cool! But it is not yet in Unicode. Most fonts only care about characters that Unicode defines. This means that fonts on your device probably don't know anything about sitelen pona.
+import FontExample from "@/components/FontExample.astro";
 
-To fix that, you can install a sitelen pona font! There is more than a [hundred](https://linku.la/fonts/) to choose from, so let me highlight a few:
+*sitelen pona* rất ngầu đét! Nhưng nó chưa được đưa vào Unicode. Phần lớn phông chỉ quan tâm đến các kí tự mà Unicode định nghĩa. Tức là các phông chữ trên thiết bị của bạn có lẽ sẽ không biết gì về sitelen pona cả.
 
-* [nasin nanpa](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-nanpa.otf) by jan Itan is the font we're using on this website. It has quite a rigid, geometric design.<br /><img src="/example-nasin-nanpa.webp" />
-* [sitelen seli kiwen](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/sitelenselikiwenasuki.ttf) by jan Lepeka is a more playful, handwritten design.<br /><img src="/example-sitelen-seli-kiwen.webp" />
-* [nasin sitelen pu mono](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-sitelen-pu-mono.otf) is another handwritten design. It uses Sonja Lang's handwriting from her 2014 book, plus some newer characters drawn by jan Pensa.<br /><img src="/example-pu-mono.webp" />
+Để khắc phục, bạn có thể cài một phông chữ sitelen pona! Có không dưới [trăm phông](https://linku.la/fonts/) để lựa chọn, nên hãy để tôi giới thiệu một vài cái:
 
-You should also know a font of great historic significance:
+* [nasin nanpa](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-nanpa.otf) của jan Itan là phông mà ta đang dùng trên website này. Nó có thiết kế cứng và hình học.<br /><FontExample font="nasin-nanpa" />
+* [sitelen seli kiwen](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/sitelenselikiwenasuki.ttf) của jan Lepeka có thiết kế vui nhộn và viết tay.<br /><FontExample font="sitelen-seli-kiwen" />
+* [nasin sitelen pu mono](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-sitelen-pu-mono.otf) là một thiết kế viết tay khác. Nó sử dụng nét chữ của Sonja Lang từ quyển sách năm 2014 của cô, và thêm một vài kí tự mới do jan Pensa vẽ.<br /><FontExample font="pu-mono" />
 
-* [linja pona](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/linja-pona.otf) by jan Same. It was made in 2016–2021, and it was the first popular sitelen pona font. It has a slightly non-standard design that looks much wider and more square than most fonts today. While linja pona was popular, *sitelen pona* gained several new glyphs, like **󱦀 kijetesantakalu** and **󱥽 monsuta**.<br /><img src="/example-linja-pona.webp" />
+Bạn cũng nên biết một phông có ý nghĩa lịch sử quan trọng:
 
-**On Discord**, we have a bot, ilo Linku, that can draw text in any sitelen pona font onto an image! This way you can chat in sitelen pona without installing anything.  
-**On desktop**, you can download one of the fonts above, and click on it. Then your system will try to install it.  
-**On mobile**, installing fonts is quite difficult. You might want to talk to someone with technical knowledge.
+* [linja pona](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/linja-pona.otf) của jan Same. Nó được làm ra vào khoảng 2016–2021, và nó là phông sitelen pona phổ biến đầu tiên. Nó có thiết kế không chuẩn một chút, trông rộng và vuông hơn phần lớn phông ngày nay. Trong khi linja pona trở nên phổ biến, *sitelen pona* có thêm vài con chữ, chẳng hạn như **󱦀 kijetesantakalu** và **󱥽 monsuta**.<br /><FontExample font="linja-pona" />
 
-## Technical details: ascii vs ucsur fonts
+**Trên Discord**, chúng tôi có một con bot, ilo Linku, có thể vẽ chữ của bất kì phông sitelen pona vào thành ảnh! Bằng cách này, bạn có thể trò chuyện bằng sitelen pona mà không cần phải tải gì cả.  
+**Trên máy tính**, bạn có thể tải một trong số các phông trên, và nháy chuột vào nó. Rồi hệ thống sẽ cố gắng cài nó.  
+**Trên điện thoại**, cài phông chữ khó hơn nhiều. Bạn có lẽ sẽ muốn nói chuyện với ai đó có kiến thức kĩ thuật.
 
-There are two main approaches to making a sitelen pona font, which we call **ascii fonts** and **ucsur fonts**.
+## Chi tiết kĩ thuật: phông ascii và ucsur
 
-In **ascii fonts**, you type Latin characters, and they get scooped up by the font, and automatically converted to sitelen pona characters while being drawn.
+Có hai cách chính để làm phông sitelen pona, mà ta sẽ gọi là **phông ascii** và **phông ucsur**.
 
-* 🎉 very intuitive to use!
-* 🙁 a lot of work to make.
-* 🙁 this is not how other writing systems work on computers.
+Trong **phông ascii**, bạn gõ các kí tự La-tinh, và cái phông sẽ vồ lấy các chữ cái, và tự động chuyển thành các kí tự sitelen pona trong khi vẽ.
 
-In **ucsur fonts**, instead of typing Latin characters, you type characters from *a different part of Unicode*. Unicode intentionally left this part blank, so that other people can use it for [their own private purposes](https://en.wikipedia.org/wiki/Private_Use_Areas). So a different organisation, [UCSUR](https://www.kreativekorp.com/ucsur/), decided this part now holds sitelen pona.
+* 🎉 rất dễ sử dụng!
+* 🙁 tốn công sức làm ra.
+* 🙁 đây không phải cách các hệ chữ viết khác hoạt động trên máy tính.
 
-* 🎉 this is how other writing systems work!
-* 🎉 less work to make!
-* 🙁 harder to use: you need to install an input method similar to the ones that exist for Hanzi, or make a keyboard layout.
+Trong **phông ucsur**, thay vì gõ các kí tự La-tinh, bạn gõ các kí tự từ *một phần khác của Unicode*. Unicode cố tình để trống phần này, để người khác có thể dùng nó cho [mục đích riêng của họ](https://en.wikipedia.org/wiki/Private_Use_Areas). Vì thế, một tổ chức khác, [UCSUR](https://www.kreativekorp.com/ucsur/), đã quyết định phần này sẽ chứa sitelen pona.
+
+* 🎉 đây là cách các hệ chữ viết khác vận hành!
+* 🎉 ít tốn sức hơn!
+* 🙁 khó sử dụng hơn: bạn sẽ cần phải cài một phương thức nhập liệu (bộ gõ) giống như bộ gõ cho chữ Hán, hoặc làm một bố cục bàn phím.
