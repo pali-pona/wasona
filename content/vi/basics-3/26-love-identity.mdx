@@ -1,0 +1,103 @@
+---
+slug: "vi/26"
+title: "bài 26: tình yêu và bản dạng"
+description: "Học olin, unpa, mama, mije, meli, tonsi, en!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "tình yêu"
+    l2: "olin"
+    junkChips: ["pilin", "wile", "pan"]
+  - l1: "tình dục"
+    l2: "unpa"
+    junkChips: ["palisa", "lupa", "pilin"]
+  - l1: "bố mẹ"
+    l2: "mama"
+    junkChips: ["olin", "jan", "soko"]
+  - l1: "đàn ông"
+    l2: "mije"
+    junkChips: ["tonsi", "meli", "suno"]
+  - l1: "phụ nữ"
+    l2: "meli"
+    junkChips: ["mije", "tonsi", "suno"]
+  - l1: "phi nhị giới"
+    l2: "tonsi"
+    junkChips: ["mije", "meli", "suno"]
+  - l1: "(từ nối chủ ngữ)"
+    l2: "en"
+    junkChips: ["ala", "lete", "sin"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "Ba tôi yêu má tôi."
+    l2: "mama mije mi li olin e mama meli mi."
+    junkChips: ["pona"]
+    alsoAccept:
+      - "mama mi mije li olin e mama mi meli."
+      - "mama mi li olin e mama mi." # lol
+  - l1: "Bạn gái tôi đáng yêu."
+    l2: "meli mi li suwi."
+    junkChips: ["pi"]
+  - l1: "Tôi thích nữ giới, nam giới, và phi nhị giới."
+    l2: "meli en mije en tonsi li pona tawa mi."
+    junkChips: ["e"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Bạn đã thấy **󱤧󱥔󱥩󱤴 ... li pona tawa mi** là một cách phổ biến để nói '*tôi thích ...*'. Và đương nhiên, ta có thể nói **󱥔󱤼 pona mute** khi ta rất thích ai đấy. Nhưng điều đó khác với khi ta *yêu* ai đấy! Ta hãy xem những từ chỉ tình yêu, và cách gọi những người bạn yêu quý:
+
+<List>
+  <Word sl="olin" m="yêu thương" />
+  <Word sl="unpa" m="quan hệ tình dục" />
+  <Word sl="mama" m="cha mẹ, ba má, ..." />
+  <Word sl="mije" m="đàn ông, người nam tính, người chồng; nam giới" />
+  <Word sl="meli" m="phụ nữ, người nữ tính, người vợ; nữ giới" />
+  <Word sl="tonsi" m="người phi nhị nguyên giới (non-binary, NB), phi quy chuẩn giới (gender-nonconforming, GNC); người chuyển giới (trans)" />
+</List>
+
+{/* A note for translators */}
+{/*
+  The definition for "tonsi" can be difficult to translate.
+  Please check the queer communities in your language, see what words they prefer.
+
+  Although I list "trans" for tonsi, this is not super central to the word.
+  Trans women usually call themselves meli, and trans men usually call themselves mije.
+  In the end, everyone chooses the label they like best.
+*/}
+
+Nhiều khoá học ngôn ngữ bắt đầu với những từ chỉ "đàn ông, phụ nữ, cô gái, cậu bé, cha, mẹ, v.v."  Trong Toki Pona, giới tính không quan trọng lắm. Bạn sẽ không thấy **󱤵 mije**, **󱤳 meli**, **󱥾 tonsi** trong từng câu văn. Chúng phần lớn sẽ xuất hiện khi bàn luận về chuẩn mực/kì vọng xã hội áp đặt về giới, và cụ thể các mối quan hệ.
+
+<List>
+  <Sentence sl="mi olin e mije mi." m="Tôi yêu bạn trai mình."/>
+  <Sentence sl="mama o!" m="Má ơi! (hoặc) Bố ơi!"/>
+  <Sentence sl="mi olin e meli." m="Mình yêu gái."/>
+</List>
+
+Khái niệm 'phi nhị nguyên giới' bắt nguồn từ văn hoá phương Tây tân thời, song bản dạng nằm ngoài nam và nữ còn tồn tại trong nhiều văn hoá khác, như [Enarei](https://en.wikipedia.org/wiki/Enaree) của người Scythia, người [fa'afafine](https://en.wikipedia.org/wiki/Fa%CA%BBafafine) tại Samoa, người Thái [kathoey](https://en.wikipedia.org/wiki/Kathoey), v.v. **󱥾 tonsi** là một từ thể hiện bất kỳ trong số chúng, nhưng không cụ thể một văn hoá nào.
+
+Thêm một số trường hợp ví dụ liên quan đến giới tính:
+
+<List>
+  <Sentence sl="len mi li mije." m="Tôi ăn mặc nam tính." />
+  <Sentence sl="jan olin mi li tonsi." m="Bạn đời tôi là người phi nhị giới." />
+  <Sentence sl="mi meli e sijelo mi kepeken misikeke." m="Tôi làm thân thể mình nữ tính hơn bằng thuốc." />
+</List>
+
+## nhiều chủ ngữ
+
+Ta đã thấy *'e ... e ...'* có thể dùng để đánh dấu nhiều tân ngữ trong câu, và *'li ... li ...'* để đánh dấu nhiều động từ. Nhưng nếu là hai chủ ngữ thì ta không thể trực tiếp đặt cạnh nhau, vì ta sẽ không biết được đầu cuối của mỗi chủ ngữ. Để giải quyết vấn đề này, ta chèn một hư từ mới vào giữa:
+
+<List>
+  <Word sl="en" m="nối các chủ ngữ" />
+  <Sentence sl="mi en ona li toki." m="Em và bác ấy đang trò chuyện." />
+  <Sentence sl="soweli en waso li utala." m="Con thú và con chim đang đánh nhau." />
+  <Sentence sl="meli en mije li unpa." m="Người phụ nữ và người đàn ông đang quan hệ tình dục." />
+</List>
+
+<Practice exercises={frontmatter.practice} />
+
+## Xem thêm
+* [Thảo luận sâu hơn về giới và Toki Pona (tiếng Anh) -- wan Tansin](https://essays-by.tamz.in/there-is-no-gender-in-toki-pona/)

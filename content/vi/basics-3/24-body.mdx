@@ -1,0 +1,115 @@
+---
+slug: "vi/24"
+title: "bài 24: cơ thể"
+description: "Học sijelo, luka, noka, lawa, kute, uta, nena, palisa, linja!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "cơ thể"
+    l2: "sijelo"
+    junkChips: ["len", "selo", "supa"]
+  - l1: "tay"
+    l2: "luka"
+    junkChips: ["pana", "moku", "pali"]
+  - l1: "chân"
+    l2: "noka"
+    junkChips: ["kama", "tawa", "awen"]
+  - l1: "đầu"
+    l2: "lawa"
+    junkChips: ["misikeke", "ijo", "moli"]
+  - l1: "tai"
+    l2: "kute"
+    junkChips: ["la", "tenpo", "mun"]
+  - l1: "miệng"
+    l2: "uta"
+    junkChips: ["kalama", "moku", "soko"]
+  - l1: "phần lồi"
+    l2: "nena"
+    junkChips: ["palisa", "lupa", "ike"]
+  - l1: "gậy"
+    l2: "palisa"
+    junkChips: ["nena", "lupa", "misikeke"]
+  - l1: "dây thừng"
+    l2: "linja"
+    junkChips: ["telo", "kon", "sama"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "Tôi đau đầu."
+    l2: "lawa mi li pakala."
+    junkChips: ["kala"]
+    alsoAccept: ["mi pakala lawa."]
+  - l1: "Bạn nghe lời. Tôi ra lệnh."
+    l2: "sina kute. mi lawa."
+    junkChips: ["luka"]
+  - l1: "Gia vị làm nóng miệng tôi."
+    l2: "namako li seli tawa uta mi."
+    junkChips: ["e"]
+  - l1: "Hãy vuốt ve con chó dễ thương!"
+    l2: "o luka e soweli suwi!"
+    junkChips: ["sewi"]
+  - l1: "Có đồi núi ở Hà Lan không?"
+    l2: "nena li lon ala lon ma Netelan?"
+    junkChips: ["e"]
+  - l1: "Thuốc chữa lành cho cơ thể người đó."
+    l2: "misikeke li pona e sijelo ona."
+    junkChips: ["pi"]
+  - l1: "Tóc cô ấy rất dễ sờ."
+    l2: "linja lawa ona li pona tawa luka."
+    junkChips: ["e"]
+    alsoAccept: ["linja ona li pona tawa luka."]
+- title: "3. Luyện thêm"
+  tasks:
+  - l1: "Tôi nghe thấy tiếng động nhỏ."
+    l2: "mi kute e kalama lili."
+    junkChips: ["li"]
+  - l1: "Chim có thể bay bằng cánh không?"
+    l2: "waso li ken ala ken tawa kepeken luka?"
+    junkChips: ["seme"]
+  - l1: "Anna muốn trở thành thủ tướng nước Đức."
+    l2: "jan Ana li wile lawa e ma Tosi."
+    junkChips: ["jan"]
+  - l1: "Ngọn núi giống như mũi trên mặt tôi."
+    l2: "nena kiwen li sama nena pi sinpin mi."
+    junkChips: ["e"]
+  - l1: "Người giàu không nghe người nghèo."
+    l2: "jan pi mani mute li kute ala e jan pi mani lili."
+    junkChips: ["seme"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Chúng ta đã biết các từ cho *mắt*, *tim*, *mặt* và *lưng*, vậy nên hãy học nốt các từ còn lại!
+
+<List>
+  <Word sl="lawa" m="đầu; dẫn dắt" />
+  <Word sl="kute" m="tai; nghe" />
+  <Word sl="nena" m="cái nhô lên, như mũi, đồi, ngực" />
+  <Word sl="uta" m="miệng, môi; hôn, cắn" />
+  <Word sl="sijelo" m="cơ thể" />
+  <Word sl="luka" m="tay; chạm" />
+  <Word sl="noka" m="chân" />
+  <Word sl="palisa" m="vật cứng dài, như cành, gậy, trượng" />
+  <Word sl="linja" m="vật linh hoạt dài, như dây, sợi thừng" />
+</List>
+
+{/* A note for translators */}
+{/*
+  Your language may have just one word for "hand, arm".
+  If that's the case, great, simply list the one word.
+  Same applies to "foot, leg".
+*/}
+
+Điều thú vị nên để ý là nhiều bộ phận cơ thể cũng có các hành động tương ứng! Cái đầu dẫn dắt, đôi mắt thì xem, cái tai nghe ngóng, cái miệng thì hôn, trái tim cảm nhận, cái tay thì chạm.
+
+<List>
+    <Sentence sl="mi wile suli e linja lawa mi." m="Tôi muốn nuôi dài tóc mình." />
+  <Sentence sl="jan lawa mi li kute e toki ike mi." m="Sếp của tôi nghe thấy lời xỉa xói của tôi." />
+  <Sentence sl="ilo lukin li pana e sitelen ante." m="Chiếc gương mang đến hình ảnh đảo ngược." />
+  <Sentence sl="sijelo mi li wile e lape." m="Cơ thể tôi cần nghỉ ngơi." />
+  <Sentence sl="palisa luka mi li suli. palisa noka mi li lili." m="Ngón tay tôi dài hơn ngón chân tôi." />
+</List>
+
+<Practice exercises={frontmatter.practice} />

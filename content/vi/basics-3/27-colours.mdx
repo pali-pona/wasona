@@ -1,0 +1,99 @@
+---
+slug: "vi/27"
+title: "bài 27: màu sắc"
+description: "Học kule, walo, pimeja, laso, loje, jelo, kin!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "màu"
+    l2: "kule"
+    junkChips: ["walo", "pimeja", "misikeke"]
+  - l1: "trắng"
+    l2: "walo"
+    junkChips: ["pimeja", "kule", "mani"]
+  - l1: "đen"
+    l2: "pimeja"
+    junkChips: ["walo", "ala", "kule"]
+  - l1: "xanh"
+    l2: "laso"
+    junkChips: ["jelo", "loje", "kasi"]
+  - l1: "đỏ"
+    l2: "loje"
+    junkChips: ["laso", "jelo", "uta"]
+  - l1: "vàng"
+    l2: "jelo"
+    junkChips: ["laso", "loje", "suno"]
+  - l1: "cũng"
+    l2: "kin"
+    junkChips: ["a", "o", "lete"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "Ban đêm, tôi vui chơi."
+    l2: "tenpo pimeja la mi musi."
+    alsoAccept: ["pimeja la mi musi."]
+    junkChips: ["jelo"]
+  - l1: "Có bụi vàng trên con ong."
+    l2: "ko jelo li lon pipi."
+    junkChips: ["loje"]
+  - l1: "Tôi cũng chơi với những viên gạch màu mè."
+    l2: "mi kin li musi kepeken leko kule."
+    junkChips: ["e"]
+  - l1: "Tuyết khiến tôi không nhìn được."
+    l2: "mi ken ala lukin tan ko walo."
+    junkChips: ["seli"]
+  - l1: "Xanh, trắng và đỏ nằm trên lá cờ."
+    l2: "laso en walo en loje li lon lipu."
+    junkChips: ["jelo"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Hãy nói về màu sắc nào!
+
+<List>
+  <Word sl="kule" m="màu, loại; rực rỡ" />
+  <Word sl="walo" m="trắng, nhạt" />
+  <Word sl="pimeja" m="đen, tối" />
+  <Word sl="loje" m="đỏ, đỏ tím" />
+  <Word sl="jelo" m="vàng" />
+  <Word sl="laso" m="xanh, xanh lá, xanh dương" />
+</List>
+
+Trong *sitelen pona*, nhiều từ về màu trông như thể chúng là *từ ghép*: nó gồm một hình tam giác từ **󱤞 kule** kết hợp với một từ khác, như **󱤂 ala**, **󱥰 uta**, **󱥤 suno**, **󱤗 kasi**. Cũng có vài con chữ ghép khác trong *sitelen pona*: **󱤶 moku**, **󱥉 pali**, **󱤙 kepeken** have a **󱤭 luka**, and **󱤕 kalama**, **󱥌 pana**, **󱥡 sona**, **󱥬 toki** dùng ba đường kẻ mà ta gọi là *'cái phát'* (emitters). Chúc mừng bạn nếu bạn đã phát hiện ra những quy luật này!
+
+Các từ chỉ màu tất nhiên nghĩa là cả *dải* màu, không chỉ những màu được liệt kê ở trên. **󱤣 laso** là một từ đặc biệt thú vị: trong tiếng Toki Pona, lục và lam là các tông màu của cùng một màu xanh, giống như trong tiếng Nhật, tiếng Việt, tiếng Zulu và nhiều ngôn ngữ khác. Điều đó có nghĩa là hai câu dưới đây đi với nhau đều hợp lí trong cả tiếng Toki Pona và tiếng Việt:
+
+<List>
+  <Word sl="kin" m="cũng" />
+  <Sentence sl="sewi li laso." m="Trời xanh." />
+  <Sentence sl="kasi kin li laso." m="Cỏ cũng xanh." />
+</List>
+
+## Bạn có cần màu sắc không?
+
+Giống như giới tính, màu sắc trong tiếng Toki Pona ít được dùng hơn bạn nghĩ. Trong các ngôn ngữ tự nhiên, màu sắc thường là cách nói ẩn dụ cho các khái niệm cụ thể hơn: *lời nói dối trắng trợn*, *chợ đen*, *sổ đỏ*. Tiếng Toki Pona không thích những lối tắt không đi thẳng vào vấn đề:
+
+{/* A note for translators */}
+{/*
+  "white lie, black market, greenhouse" may not make sense in your language.
+  You may replace them with similar colour-noun pairs that are more suitable.
+*/}
+
+<List>
+  <Sentence sl="lipu loje" m="sổ màu đỏ" />
+  <Sentence sl="lipu ni la jan li ken ijo lon ma" m="sổ đỏ" />
+</List>
+
+Có sự khác biệt lớn giữa một ngôi nhà trắng và Nhà Trắng:
+
+<List>
+  <Sentence sl="tomo walo" m="nhà trắng" />
+  <Sentence sl="tomo ni la jan li lawa e ma Mewika." m="Nhà Trắng" />
+</List>
+
+Giờ tôi mới đề cập đến, bởi vì màu sắc là ví dụ hiển nhiên nhất, nhưng nó cũng đúng với các cụm từ khác! Trước khi sử dụng tính từ, hãy dừng lại mà nghĩ: các tính từ trên có phải là phần quan trọng bạn muốn nói đến không, hay chỉ là con đường tắt để nói về thứ gì khác?
+
+<Practice exercises={frontmatter.practice} />

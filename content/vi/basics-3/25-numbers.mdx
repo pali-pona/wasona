@@ -1,0 +1,106 @@
+---
+slug: "vi/25"
+title: "bài 25: số"
+description: "Học nanpa, wan, tu, ale, kipisi!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "số"
+    l2: "nanpa"
+    junkChips: ["mute", "sama", "li"]
+  - l1: "một"
+    l2: "wan"
+    junkChips: ["pini", "nasin", "ni"]
+  - l1: "hai"
+    l2: "tu"
+    junkChips: ["sama", "mute", "kipisi"]
+  - l1: "mọi"
+    l2: "ale"
+    junkChips: ["kala", "linja", "ala"]
+  - l1: "tách"
+    l2: "kipisi"
+    junkChips: ["anu", "ken", "weka"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "tám"
+    l2: "luka tu wan"
+    junkChips: ["tu"]
+  - l1: "Bạn cắt bánh."
+    l2: "sina kipisi e pan."
+    junkChips: ["li"]
+  - l1: "Hai chúng ta kết hợp với nhau."
+    l2: "mi tu li kama wan."
+    junkChips: ["pi"]
+  - l1: "Tôi có thể nói ba thứ tiếng."
+    l2: "mi sona e toki tu wan."
+    junkChips: ["luka"]
+    alsoAccept: ["mi sona toki tu wan."]
+  - l1: "5 Euro"
+    l2: "mani luka pi ma Elopa"
+    junkChips: ["tu"]
+  - l1: "Tháng tư bắt đầu."
+    l2: "tenpo mun nanpa tu tu li open."
+    junkChips: ["suno"]
+    alsoAccept: ["mun nanpa tu tu li open."]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+## Số đếm
+
+Hãy nói về các chữ số nào!
+
+<List>
+  <Word sl="wan" m="một; thống nhất" />
+  <Word sl="tu" m="hai; chia" />
+  <Word sl="luka" m="năm, tay" />
+  <Word sl="mute" m="nhiều" />
+  <Word sl="ale" m="tất cả, mọi" />
+  <Word sl="kipisi" m="miếng, phần; tách" />
+</List>
+
+Tiếng Toki Pona có các từ cho số 1, 2, 5, nhưng không có 3 hay 4! Nhưng thế cũng không quá kì lạ. Bạn có thể hình dung **󱥳 wan**, **󱥮 tu**, **󱤭 luka** giống những đồng xu 1, 2, và 5 đơn vị. Hãy thử đếm từ 1 đến 10:
+
+<List>
+    <Word sl="wan" m="một" />
+    <Word sl="tu" m="hai" />
+    <Word sl="tu wan" m="ba" />
+    <Word sl="tu tu" m="bốn" />
+    <Word sl="luka" m="năm" />
+    <Word sl="luka wan" m="sáu" />
+    <Word sl="luka tu" m="bảy" />
+    <Word sl="luka tu wan" m="tám" />
+    <Word sl="luka tu tu" m="chín" />
+    <Word sl="luka luka" m="mười" />
+</List>
+
+Trong nhiều trường hợp, chỉ cần biết các số nhỏ là đủ. Nhưng nếu bạn muốn nói về các khoản thanh toán hay lịch Gregory (dương lịch), sẽ có một trang bàn về các số lớn ở bên dưới.
+
+## Số thứ tự
+
+Thông thường, số chỉ là tính từ:
+
+<List>
+    <Word sl="kala wan" m="một con cá" />
+    <Word sl="soko tu tu" m="bốn cây nấm" />
+    <Word sl="mun luka" m="năm tháng" />
+</List>
+
+Nhưng trên là số *đếm*: những số nói về số lượng. Ngoài số đếm còn có số *thứ tự*: những số nói về... thứ tự. Để tạo số thứ tự, chỉ cần dùng **󱤽 nanpa** + số:
+
+<List>
+    <Word sl="nanpa" m="số; thứ ..., số ..." />
+    <Word sl="kala nanpa wan" m="con cá thứ nhất (đầu tiên)" />
+    <Word sl="soko nanpa tu tu" m="cây nấm thứ tư" />
+    <Word sl="mun nanpa luka" m="tháng thứ năm, tháng năm" />
+</List>
+
+(Nhân tiện, **󱤽 nanpa** đặc biệt ở chỗ nó không cần **󱥍 pi**.)
+
+<Practice exercises={frontmatter.practice} />
+
+## Xem thêm
+* [H: làm sao để tôi nói về số lớn?](/vi/large-numbers/)

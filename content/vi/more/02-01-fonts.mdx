@@ -1,0 +1,39 @@
+---
+slug: "vi/fonts"
+title: "H: làm sao để gõ sitelen pona?"
+description: "Học về phông chữ!"
+---
+
+import FontExample from "@/components/FontExample.astro";
+
+*sitelen pona* rất ngầu đét! Nhưng nó chưa được đưa vào Unicode. Phần lớn phông chỉ quan tâm đến các kí tự mà Unicode định nghĩa. Tức là các phông chữ trên thiết bị của bạn có lẽ sẽ không biết gì về sitelen pona cả.
+
+Để khắc phục, bạn có thể cài một phông chữ sitelen pona! Có không dưới [trăm phông](https://linku.la/fonts/) để lựa chọn, nên hãy để tôi giới thiệu một vài cái:
+
+* [nasin nanpa](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-nanpa.otf) của jan Itan là phông mà ta đang dùng trên website này. Nó có thiết kế cứng và hình học.<br /><FontExample font="nasin-nanpa" />
+* [sitelen seli kiwen](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/sitelenselikiwenasuki.ttf) của jan Lepeka có thiết kế vui nhộn và viết tay.<br /><FontExample font="sitelen-seli-kiwen" />
+* [nasin sitelen pu mono](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-sitelen-pu-mono.otf) là một thiết kế viết tay khác. Nó sử dụng nét chữ của Sonja Lang từ quyển sách năm 2014 của cô, và thêm một vài kí tự mới do jan Pensa vẽ.<br /><FontExample font="pu-mono" />
+
+Bạn cũng nên biết một phông có ý nghĩa lịch sử quan trọng:
+
+* [linja pona](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/linja-pona.otf) của jan Same. Nó được làm ra vào khoảng 2016–2021, và nó là phông sitelen pona phổ biến đầu tiên. Nó có thiết kế không chuẩn một chút, trông rộng và vuông hơn phần lớn phông ngày nay. Trong khi linja pona trở nên phổ biến, *sitelen pona* có thêm vài con chữ, chẳng hạn như **󱦀 kijetesantakalu** và **󱥽 monsuta**.<br /><FontExample font="linja-pona" />
+
+**Trên Discord**, chúng tôi có một con bot, ilo Linku, có thể vẽ chữ của bất kì phông sitelen pona vào thành ảnh! Bằng cách này, bạn có thể trò chuyện bằng sitelen pona mà không cần phải tải gì cả.  
+**Trên máy tính**, bạn có thể tải một trong số các phông trên, và nháy chuột vào nó. Rồi hệ thống sẽ cố gắng cài nó.  
+**Trên điện thoại**, cài phông chữ khó hơn nhiều. Bạn có lẽ sẽ muốn nói chuyện với ai đó có kiến thức kĩ thuật.
+
+## Chi tiết kĩ thuật: phông ascii và ucsur
+
+Có hai cách chính để làm phông sitelen pona, mà ta sẽ gọi là **phông ascii** và **phông ucsur**.
+
+Trong **phông ascii**, bạn gõ các kí tự La-tinh, và cái phông sẽ vồ lấy các chữ cái, và tự động chuyển thành các kí tự sitelen pona trong khi vẽ.
+
+* 🎉 rất dễ sử dụng!
+* 🙁 tốn công sức làm ra.
+* 🙁 đây không phải cách các hệ chữ viết khác hoạt động trên máy tính.
+
+Trong **phông ucsur**, thay vì gõ các kí tự La-tinh, bạn gõ các kí tự từ *một phần khác của Unicode*. Unicode cố tình để trống phần này, để người khác có thể dùng nó cho [mục đích riêng của họ](https://en.wikipedia.org/wiki/Private_Use_Areas). Vì thế, một tổ chức khác, [UCSUR](https://www.kreativekorp.com/ucsur/), đã quyết định phần này sẽ chứa sitelen pona.
+
+* 🎉 đây là cách các hệ chữ viết khác vận hành!
+* 🎉 ít tốn sức hơn!
+* 🙁 khó sử dụng hơn: bạn sẽ cần phải cài một phương thức nhập liệu (bộ gõ) giống như bộ gõ cho chữ Hán, hoặc làm một bố cục bàn phím.
